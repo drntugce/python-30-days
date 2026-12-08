@@ -1,3 +1,3 @@
-# python-30-gun
-Bilgileri tazelemek.
-30 günlük python çalışmam.
+# python-30-days
+Refreshing my knowledge.
+My 30-day Python learning journey.
